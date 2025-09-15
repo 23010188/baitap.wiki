@@ -1,4 +1,4 @@
-Migration là gì?
+#Migration là gì?
 
 Migration là quá trình quản lý và thay đổi cấu trúc cơ sở dữ liệu (database schema) một cách có kiểm soát.
 Nó giúp bạn:
@@ -23,7 +23,7 @@ Hỗ trợ triển khai (deployment): từ máy dev → staging → production.
 
 Có thể rollback (quay lui) nếu migration bị lỗi.
 
-Code : Create table
+ #Code : Create table
 
 public function up()
 {
