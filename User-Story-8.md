@@ -32,7 +32,7 @@ public function up()
         $table->string('name', 100);
         $table->integer('age')->nullable();
         $table->string('class_id', 10)->nullable();
-        $table->timestamps(); // created_at, updated_at
+        $table->timestamps(); 
     });
 }
 
