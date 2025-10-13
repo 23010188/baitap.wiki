@@ -29,3 +29,7 @@ use App\Http\Controllers\TypeProductController;
 use App\Http\Controllers\Auth\RegisteredUserController;
 Route::get('/', [HomeController::class, 'index']);
 Route::get('/trang-chu', [HomeController::class, 'index']);
+
+
+
+# Demo :
