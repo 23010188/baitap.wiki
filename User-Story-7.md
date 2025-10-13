@@ -1,10 +1,34 @@
-Database model là một cách trừu tượng hóa để mô tả cấu trúc dữ liệu trong hệ thống quản lý cơ sở dữ liệu (DBMS).
-Nó quy định:
+View
 
-Cách dữ liệu được lưu trữ (dạng bảng, cây, đồ thị, document,…).
+🧩 Khái niệm View
 
-Cách các dữ liệu liên kết với nhau (quan hệ, kết nối, ánh xạ).
+View (trong mô hình MVC: Model - View - Controller) là thành phần hiển thị giao diện người dùng.
+Nói đơn giản, View là nơi hiển thị dữ liệu mà Controller gửi đến, giúp người dùng xem và tương tác với ứng dụng.
 
-Cách dữ liệu được truy vấn và thao tác (SQL hoặc NoSQL).
+Cú pháp Blade:
 
-Nói đơn giản: Database model chính là “khung thiết kế” của cơ sở dữ liệu.
+Kết hợp Layout:
+<html>
+<head><title>@yield('title')</title></head>
+<body>
+    <div class="container">
+        @yield('content')
+    </div>
+</body>
+</html>
+
+Ví dụ sử dụng layout:
+@extends('layouts.app')
+
+@section('title', 'Trang chủ')
+
+@section('content')
+    <h1>Chào mừng bạn đến trang chủ!</h1>
+@endsection
+
+- Như vậy, Route – Controller – View tạo thành dòng chảy MVC trong Laravel:
+Người dùng truy cập URL → Route xác định.
+
+Route gọi Controller → Controller xử lý dữ liệu từ Model.
+
+Controller trả về View → View render dữ liệu cho người dùng.
